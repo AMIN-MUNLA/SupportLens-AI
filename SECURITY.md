@@ -1,0 +1,2 @@
+# Security and privacy
+This is an experimental triage tool, not a vulnerability scanner. Do not use outputs for automatic security decisions. Never commit tokens, raw customer data or credentials. Public issue text may still contain personal information; minimize and redact before persistence. Treat text as untrusted. Report suspected security problems privately to the repository owner. Do not post exploit details publicly. No network access is required by M0.
